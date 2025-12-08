@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sorteo</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/ico" href="im.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div id="mainContent" style="display:none;">
+
+  <div class="logo">
+    <img src="logo.png" alt="logo" onclick="location.href='index.html'">
+  </div>
+
+  <h1>Sorteo de un Portátil ASUS</h1>
+  <h2><span>Instrucciones para participar</span></h2>
+  <h3 class="flecha"><span>↓</span></h3>
+
+  <div class="btn-container">
+  <button id="openPopup">Instrucciones para participar</button>
+  <button id="openSpecs">Ficha Técnica</button>
+</div>
+
+<div class="overlay" id="specsOverlay">
+  <div class="popup specs-popup">
+    <button class="close-btn" id="closeSpecs">&times;</button>
+    <h3 class="titulo_instrucciones">Ficha Técnica</h3>
+
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="general">General</button>
+      <button class="tab-btn" data-tab="pantalla">Pantalla</button>
+      <button class="tab-btn" data-tab="conectividad">Conectividad</button>
+      <button class="tab-btn" data-tab="bateria">Dimensiones y Batería</button>
+    </div>
+
+    <div class="tab-content active" id="general">
+      <ul>
+        <li>Procesador: Intel Core i3-1315U</li>
+        <li>Memoria RAM: 8GB DDR4 (ampliable a 16GB)</li>
+        <li>Almacenamiento: SSD 512GB M.2 NVMe</li>
+        <li>Sistema Operativo: Windows 11 pro</li>
+      </ul>
+    </div>
+
+    <div class="tab-content" id="pantalla">
+      <ul>
+        <li>Pantalla: 15,6" FULL HD IPS</li>
+        <li>AntiGlare / 250nits / 60Hz / NTSC 45%</li>
+        <li>Retroiluminación LED</li>
+      </ul>
+    </div>
+
+    <div class="tab-content" id="conectividad">
+      <ul>
+        <li>Wi-Fi 6: 802.11ax</li>
+        <li>Bluetooth 5.2</li>
+        <li>Puertos: 2x USB-C, 2x USB-A, 1x HDMI 1.4, 1x Jack 3,5mm</li>
+      </ul>
+    </div>
+
+    <div class="tab-content" id="bateria">
+      <ul>
+        <li>Batería: 42Wh, 3 celdas, Iones de Litio</li>
+        <li>Peso: 1,70 Kg</li>
+        <li>Dimensiones: 359 x 232 x 17.9 mm</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+  <div class="overlay" id="overlay">
+    <div class="popup">
+      <button class="close-btn" id="closePopup">&times;</button>
+      <h3 class="titulo_instrucciones">Instrucciones</h3>
+      <ul>
+        <li>- Tendrás que realizar una compra mínima de 20 € en nuestra tienda.</li>
+        <li>- Deposita el ticket en el buzón de los Reyes Magos con tu nombre y teléfono.</li>
+        <li>- La noche del día 5 de enero será sorteado en directo por Facebook.</li>
+      </ul>
+    </div>
+  </div>
+
+ <div class="sorteo-items">
+  <img src="image_1.jpg" alt="Objeto 1" class="lightbox-img">
+  <img src="image_2.jpg" alt="Objeto 2" class="lightbox-img">
+  <img src="image_3.jpg" alt="Objeto 3" class="lightbox-img">
+</div>
+
+<div id="lightboxOverlay" class="overlay">
+  <img id="lightboxImg" src="" alt="">
+</div>
+</div>
+
+<div class="intro-overlay" id="introOverlay">
+  <div class="intro-popup">
+    <img class="bg-float float1" src="copo.png">
+    <img class="bg-float float2" src="copo.png">
+    <img class="bg-float float3" src="copo.png">
+    <img class="bg-float float4" src="copo.png">
+    <img class="bg-float float5" src="regalo.png">
+    <img class="bg-float float6" src="regalo.png">
+    <img class="bg-float float7" src="regalo.png">
+    <img class="bg-float float8" src="regalo.png">
+
+    <p>¡Hola!! Somos los <strong>Reyes Magos de INFOMARKT</strong> y este año estamos preparando un regalo muy especial…</p>
+    <button id="closeIntro" class="intro-btn">Continuar</button>
+  </div>
+</div>
+
+  <script src="index.js"></script>
+</body>
+</html>
